@@ -1,7 +1,7 @@
 {
     "pack": {
-        "description": "TPE-Datapack · The Past Echoes",
-        "min_format": 129,
+        "description": "TPE · The Past Echoes",
+        "min_format": 104,
         "max_format": 129
     }
 }
