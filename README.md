@@ -31,4 +31,8 @@ Itens artificiais e o Grimório das Relíquias.
 
 
 
+## Contribuidores
+**IgorOGamer1873**: criador do TPE, ideias, história e design.  
+**Claude** (IA da Anthropic, pelo Claude Code): ajuda na programação do datapack.  
+
 Copyright (C) 2026 IgorOGamer1873. Licenciado sob a GPL-3.0, veja o arquivo LICENSE.
