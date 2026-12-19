@@ -1,0 +1,8 @@
+execute rotated 0 0 run particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.0} ^ ^1 ^1.2 0 0 0 0 1 force @a[distance=..48]
+execute rotated 45 0 run particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.0} ^ ^1 ^1.2 0 0 0 0 1 force @a[distance=..48]
+execute rotated 90 0 run particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.0} ^ ^1 ^1.2 0 0 0 0 1 force @a[distance=..48]
+execute rotated 135 0 run particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.0} ^ ^1 ^1.2 0 0 0 0 1 force @a[distance=..48]
+execute rotated 180 0 run particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.0} ^ ^1 ^1.2 0 0 0 0 1 force @a[distance=..48]
+execute rotated 225 0 run particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.0} ^ ^1 ^1.2 0 0 0 0 1 force @a[distance=..48]
+execute rotated 270 0 run particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.0} ^ ^1 ^1.2 0 0 0 0 1 force @a[distance=..48]
+execute rotated 315 0 run particle minecraft:dust{color:[1.0,0.9,0.4],scale:1.0} ^ ^1 ^1.2 0 0 0 0 1 force @a[distance=..48]

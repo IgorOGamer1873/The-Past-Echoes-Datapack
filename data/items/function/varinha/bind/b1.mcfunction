@@ -1,1 +1,1 @@
-execute as @a at @s if items entity @s weapon.mainhand blaze_rod[custom_data={VI:1b,IE:1b,E:1b}] if block ~ ~ ~ lava run effect give @s regeneration 1 0 true
+execute if score @s Ligamento_Varinha_Infernal matches 1 if items entity @s weapon.mainhand blaze_rod[custom_data={VI:1b,IE:1b,E:1b}] at @s if block ~ ~ ~ lava unless data entity @s active_effects[{id:"minecraft:regeneration"}] run effect give @s regeneration 2 1 true

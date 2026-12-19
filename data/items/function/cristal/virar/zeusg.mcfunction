@@ -1,0 +1,2 @@
+# Cristal -> Fúria de Zeus Evoluída
+give @s golden_spear[custom_model_data={strings:["metamorfo"]},custom_data={Zeus:1b,IE:1b,E:1b},custom_name={"bold":true,"color":"gold","italic":false,"obfuscated":false,"strikethrough":false,"text":"Fúria de Zeus Evoluída","underlined":false},unbreakable={},enchantments={"knockback":2},lore=[{"bold":true,"color":"gold","text":"Vindo daquele chamado de Deus do Trovão."},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}]] 1

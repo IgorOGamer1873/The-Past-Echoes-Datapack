@@ -1,0 +1,20 @@
+scoreboard players reset @s CristalCD
+scoreboard players reset @s CristalCdS
+scoreboard players reset @s FormaCdS
+scoreboard players reset @s ClavaCD
+scoreboard players reset @s CapaCD
+scoreboard players reset @s VoidCD
+scoreboard players reset @s BioCD
+scoreboard players reset @s FormaCdS
+scoreboard players reset @s FormaC1
+scoreboard players reset @s FormaC2
+scoreboard players reset @s FormaC3
+scoreboard players reset @s FormaC4
+scoreboard players reset @s FormaC5
+scoreboard players reset @s FormaC6
+scoreboard players reset @s FormaC7
+scoreboard players reset @s FormaC8
+scoreboard players reset @s FormaC10
+scoreboard players reset @s FormaC11
+scoreboard players reset @s FormaC12
+scoreboard players operation @s R_recargas = #v R_recargas

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:death_protection": {
+      "death_effects": []
+    }
+  }
+}

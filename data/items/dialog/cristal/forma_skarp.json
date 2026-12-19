@@ -1,0 +1,82 @@
+{
+  "type": "minecraft:confirmation",
+  "title": {
+    "color": "dark_purple",
+    "text": "Ser como Skarp",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Tá. Meu corpo, minha lâmina. Cinco minutos. Não me faça parecer fraca."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "light_purple",
+          "text": "Corpo de Skarp · Vazio de Skarp · Lâmina Vazia com os ataques dela:"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Tempestade de Lâminas · Investida Abissal · Execução · Rasgo do Vazio"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gray",
+          "text": "Recarga do cristal: 15 minutos",
+          "italic": true
+        }
+      ],
+      "width": 320
+    }
+  ],
+  "yes": {
+    "label": {
+      "color": "dark_purple",
+      "text": "Aceitar o corpo de Skarp",
+      "bold": true
+    },
+    "width": 180,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 61"
+    }
+  },
+  "no": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 120,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

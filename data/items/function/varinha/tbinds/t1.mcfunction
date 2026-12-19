@@ -1,1 +1,1 @@
-execute as @a if score @s Ligamento_Varinha_Infernal matches 4 run function items:varinha/tbinds/t1.1
+execute as @a[scores={Ligamento_Varinha_Infernal=4}] run function items:varinha/tbinds/t1.1

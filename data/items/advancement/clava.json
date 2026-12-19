@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "clava": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:mace",
+          "predicates": {
+            "minecraft:custom_data": "{Clava:1b}"
+          }
+        }
+      }
+    },
+    "corpo": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:mace",
+          "predicates": {
+            "minecraft:custom_data": "{Corpo:1b}"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "clava",
+      "corpo"
+    ]
+  ],
+  "rewards": {
+    "function": "items:clava/carregar"
+  }
+}

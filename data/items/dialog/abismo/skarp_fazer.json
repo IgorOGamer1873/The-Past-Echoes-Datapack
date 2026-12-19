@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "O que fazer",
+    "color": "gray",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Siga as runas. Elas falam pra onde ir, e se você ouvir, uma luz te mostra o caminho."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "A oeste fica o Fosso dos Ecos, onde o Abismo testa sua força. A leste, os Laços: vença o Guardião e as bindings das suas relíquias serão suas."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Ao norte, a trilha que eu subi quando saí daqui, e o Santuário. Ao sul, o Trono de Maeron. É lá que você pede pra ser testado: por mim, pelo Hastor, pelos deuses... e por ele."
+        }
+      ]
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Voltar",
+      "color": "gray"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "items:abismo/skarp"
+    }
+  }
+}

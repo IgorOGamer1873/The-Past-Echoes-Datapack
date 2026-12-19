@@ -1,0 +1,20 @@
+scoreboard players reset @s QC_bonnir
+scoreboard players reset @s QC_ferrun
+scoreboard players reset @s QS_phantom
+scoreboard players reset @s QS_blaze
+scoreboard players reset @s QS_bolo
+scoreboard players reset @s QS_mob
+scoreboard players reset @s QS_corrida
+scoreboard players reset @s QS_resist
+scoreboard players reset @s QP_vamp
+scoreboard players reset @s QP_lob
+scoreboard players reset @s QP_capa
+scoreboard players reset @s QP_guloso
+scoreboard players reset @s QP_bonnir
+scoreboard players reset @s QP_ferrun
+scoreboard players reset @s QP_bio
+scoreboard players reset @s QP_zeus
+scoreboard players reset @s QP_chip
+scoreboard players reset @s QP_varinha
+scoreboard players reset @s QP_aeralin
+scoreboard players operation @s R_provas = #v R_provas

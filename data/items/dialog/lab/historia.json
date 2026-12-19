@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "...",
+    "color": "red",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "H-História? Prefiro não falar."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": {
+        "color": "gray",
+        "italic": true,
+        "text": "Ele desvia o olhar e volta a mexer nos frascos."
+      }
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Voltar",
+      "color": "gray"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "items:lab/igor"
+    }
+  }
+}

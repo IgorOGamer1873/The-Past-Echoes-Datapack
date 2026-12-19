@@ -1,0 +1,87 @@
+{
+  "type": "minecraft:confirmation",
+  "title": {
+    "color": "dark_purple",
+    "text": "Skarp, Deusa da Escuridão",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Força. Dano. Ninguém de pé na tua frente. É isso que você quer? É isso que eu dou."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Hastor: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Poder sem freio foi o que criou Zayros. Cuidado com o que pede."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "light_purple",
+          "text": "Força IV · +8 de dano · Velocidade III · Pressa III · Super pulo II · Visão noturna"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gray",
+          "text": "Recarga do cristal: 8 minutos",
+          "italic": true
+        }
+      ],
+      "width": 320
+    }
+  ],
+  "yes": {
+    "label": {
+      "color": "dark_purple",
+      "text": "Aceitar o vazio",
+      "bold": true
+    },
+    "width": 150,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 21"
+    }
+  },
+  "no": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 150,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

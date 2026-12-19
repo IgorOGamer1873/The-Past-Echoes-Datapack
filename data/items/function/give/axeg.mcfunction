@@ -1,1 +1,1 @@
-give @p netherite_axe[custom_data={Sac:1b,IE:1b},custom_name={"bold":true,"color":"black","italic":false,"text":"Machado Vazio da Skarp"},unbreakable={},lore=[{"bold":true,"color":"black","text":"Nascido de um grande preço pago apenas por poder."}]] 1
+give @p netherite_sword[custom_data={Sac:1b,IE:1b},custom_name={"bold":true,"color":"black","italic":false,"text":"Espada Vazia da Skarp"},unbreakable={},lore=[{"bold":true,"color":"black","text":"Nascida da escuridão, dada por Zayros à Skarp e agora a você pela prova que és digno ao vence-la"}]] 1

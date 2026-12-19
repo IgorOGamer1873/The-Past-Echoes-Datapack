@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "lugar": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "minecraft:trial_chambers"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "items:maeron/altar/lugar_camara"
+  }
+}

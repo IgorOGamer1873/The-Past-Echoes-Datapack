@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "T": "minecraft:tnt",
+    "O": "minecraft:obsidian",
+    "P": "minecraft:diamond_pickaxe"
+  },
+  "pattern": [
+    "TOT",
+    "OPO",
+    "TOT"
+  ],
+  "result": {
+    "id": "minecraft:diamond_pickaxe",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Picareta Sísmica",
+        "color": "gold",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Artificial · Terra",
+          "color": "gold",
+          "italic": false,
+          "bold": true
+        },
+        {
+          "text": "Minera em 3x3.",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Agachado: minera um bloco só.",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "Art": true,
+        "ArtTerra": true
+      }
+    }
+  }
+}

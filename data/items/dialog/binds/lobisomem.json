@@ -1,0 +1,85 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Bindings · Totem do Lobisomem",
+    "color": "gray",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 300,
+      "contents": {
+        "text": "Escolha uma binding. Só uma fica ativa por vez, e ela some se o item sair do seu inventário.",
+        "color": "gray"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": [
+        {
+          "text": "1 · ",
+          "color": "gray",
+          "bold": true
+        },
+        {
+          "text": "Visão noturna enquanto carregar o totem",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Totem_do_Lobisomem set 1"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "2 · ",
+          "color": "gray",
+          "bold": true
+        },
+        {
+          "text": "De dia, a Caçada te dá +5 corações, Força e Velocidade",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Totem_do_Lobisomem set 2"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "3 · ",
+          "color": "gray",
+          "bold": true
+        },
+        {
+          "text": "De noite, a Caçada te dá +10 corações, Força II e Velocidade II",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Totem_do_Lobisomem set 3"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "text": "Fechar",
+      "color": "gray"
+    },
+    "width": 150
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

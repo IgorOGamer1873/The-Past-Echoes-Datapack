@@ -1,0 +1,175 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "color": "light_purple",
+    "text": "Mente de Maeron",
+    "bold": true
+  },
+  "external_title": {
+    "color": "light_purple",
+    "text": "Cristal de Maeron"
+  },
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:amethyst_shard",
+        "components": {
+          "minecraft:item_model": "tpe:cristal_maeron",
+          "minecraft:enchantment_glint_override": true
+        }
+      },
+      "show_tooltip": false,
+      "show_decorations": false
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Hastor: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Cada portador vem pedir alguma coisa. Luz pra proteger, ou o vazio dela pra atacar."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Ou os dois, se você for bom de conversa. Ninguém foi ainda."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gray",
+          "text": "O que você quer?",
+          "italic": true
+        }
+      ],
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "color": "gold",
+        "text": "☀ Pedir a luz de Hastor"
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 1"
+      },
+      "tooltip": {
+        "color": "yellow",
+        "text": "Vida, escudo de luz e regeneração"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_purple",
+        "text": "☾ Pedir o vazio de Skarp"
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 2"
+      },
+      "tooltip": {
+        "color": "light_purple",
+        "text": "Força, dano e velocidade"
+      }
+    },
+    {
+      "label": {
+        "color": "light_purple",
+        "text": "✦ Convencer os dois a virarem Maeron",
+        "bold": true
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 3"
+      },
+      "tooltip": {
+        "color": "white",
+        "text": "Os dois poderes juntos... se você convencer os dois"
+      }
+    },
+    {
+      "label": {
+        "color": "aqua",
+        "text": "◆ Transformar o cristal"
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 4"
+      },
+      "tooltip": {
+        "color": "aqua",
+        "text": "O cristal assume a forma de outra relíquia"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "⚔ Ser como Hastor"
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 5"
+      },
+      "tooltip": {
+        "color": "yellow",
+        "text": "O corpo e os ataques dele por 5 minutos... se ele deixar"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_purple",
+        "text": "⚔ Ser como Skarp"
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 6"
+      },
+      "tooltip": {
+        "color": "light_purple",
+        "text": "O corpo e os ataques dela por 5 minutos... se ela deixar"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "color": "gray",
+      "text": "Sair da mente de Maeron"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 9"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

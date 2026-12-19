@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Pé de Bonnir",color:"green",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_bonnir"},color:"white"},{text:" / 5000 metros correndo",color:"gray"}]

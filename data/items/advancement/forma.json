@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "using_item": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:diamond_axe",
+            "minecraft:netherite_sword",
+            "minecraft:mace",
+            "minecraft:netherite_spear"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{Forma:1b}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "items:forma/usar"
+  }
+}

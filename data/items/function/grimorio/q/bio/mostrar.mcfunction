@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Bio-Catalisador",color:"aqua",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_bio"},color:"white"},{text:" / 8 poderes roubados",color:"gray"}]

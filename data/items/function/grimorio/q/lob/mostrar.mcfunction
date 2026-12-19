@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Totem do Lobisomem",color:"gray",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_lob"},color:"white"},{text:" / 20 abates na lua cheia",color:"gray"}]

@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Grito de Ferrun",color:"dark_gray",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_ferrun"},color:"white"},{text:" / 100 de vida resistida",color:"gray"}]

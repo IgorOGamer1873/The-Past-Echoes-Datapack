@@ -1,0 +1,255 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "color": "aqua",
+    "text": "Transformar o cristal",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Hastor: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Uma fração de Maeron pode tomar a forma de qualquer relíquia."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Mas é só a forma. Soltou da mão, volta a ser cristal."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gray",
+          "text": "Escolha a forma:",
+          "italic": true
+        }
+      ],
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "color": "aqua",
+        "text": "Coração de Aeralin Evoluído"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 101"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_gray",
+        "text": "Espada Vazia da Skarp"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 102"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_red",
+        "text": "Coração do Berserker"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 103"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_gray",
+        "text": "Coração de Zayros"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 104"
+      }
+    },
+    {
+      "label": {
+        "color": "aqua",
+        "text": "Bio-Catalisador Evoluído"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 105"
+      }
+    },
+    {
+      "label": {
+        "color": "green",
+        "text": "Pé de Bonnir Evoluído"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 106"
+      }
+    },
+    {
+      "label": {
+        "color": "#8C8C8C",
+        "text": "Membrana Espectral Evoluída"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 107"
+      }
+    },
+    {
+      "label": {
+        "color": "aqua",
+        "text": "Chip-Mestre Evoluído"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 108"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_gray",
+        "text": "Grito De Ferrun Evoluído"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 109"
+      }
+    },
+    {
+      "label": {
+        "color": "green",
+        "text": "Espada do Guloso evoluida"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 110"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_red",
+        "text": "Machado de Batalha do Hastor"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 111"
+      }
+    },
+    {
+      "label": {
+        "color": "gray",
+        "text": "Totem do Lobisomem evoluído"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 112"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_red",
+        "text": "Espada do Vampiro evoluída"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 113"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_red",
+        "text": "Varinha do Inferno evoluída"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 114"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "Fúria de Zeus Evoluída"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 115"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_red",
+        "text": "Clava de Hastor"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 116"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_purple",
+        "text": "Lança da Skarp"
+      },
+      "width": 170,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 117"
+      }
+    }
+  ],
+  "columns": 2,
+  "exit_action": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "Por onde começar",
+    "color": "red",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Primeiro, sobreviva. Faça uma base, pegue equipamento."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Depois faça o Grimório e descubra a prova da sua relíquia."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Dizem que existe um laboratório por aí, de alguém que estuda o que sobrou da guerra. Vale a visita."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "E se um dia achar uma fenda escura no chão... entre por sua conta e risco."
+        }
+      ]
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Voltar",
+      "color": "gray"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "items:spawn/igor"
+    }
+  }
+}

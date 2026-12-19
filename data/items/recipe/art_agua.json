@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "N": "minecraft:nautilus_shell",
+    "P": "minecraft:prismarine_crystals",
+    "S": "minecraft:diamond_spear",
+    "C": "minecraft:prismarine_shard"
+  },
+  "pattern": [
+    " N ",
+    "PSP",
+    " C "
+  ],
+  "result": {
+    "id": "minecraft:diamond_spear",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Lança da Maré",
+        "color": "aqua",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Artificial · Água",
+          "color": "aqua",
+          "italic": false,
+          "bold": true
+        },
+        {
+          "text": "A investida fica mais forte na água e na chuva.",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Quem for atingido fica encharcado e lento.",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "Art": true,
+        "ArtAgua": true
+      },
+      "minecraft:enchantments": {
+        "minecraft:lunge": 3,
+        "items:mare": 1
+      }
+    }
+  }
+}

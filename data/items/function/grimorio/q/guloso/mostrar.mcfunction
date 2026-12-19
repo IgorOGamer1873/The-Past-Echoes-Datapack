@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Espada do Guloso",color:"green",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_guloso"},color:"white"},{text:" / 30 fatias de bolo",color:"gray"}]

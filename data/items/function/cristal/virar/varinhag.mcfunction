@@ -1,0 +1,2 @@
+# Cristal -> Varinha do Inferno evoluída
+give @s blaze_rod[custom_model_data={strings:["metamorfo"]},custom_name={"bold":true,"color":"dark_red","italic":false,"text":"Varinha do Inferno evoluída"},custom_data={VI:1b,IE:1b,E:1b},enchantment_glint_override=true,enchantments={"fire_aspect":3,"sharpness":1,"knockback":4},damage=2,lore=[{"bold":true,"color":"dark_red","text":"Vindo do próprio Deus do Inferno."},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}],consumable={consume_seconds:1000000000}] 1

@@ -1,0 +1,1107 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:ender_eye",
+    "minecraft:lapis_lazuli"
+  ],
+  "result": {
+    "id": "minecraft:written_book",
+    "count": 1,
+    "components": {
+      "minecraft:written_book_content": {
+        "title": "Grimório das Relíquias",
+        "author": "???",
+        "pages": [
+          [
+            {
+              "text": "Grimório das\nRelíquias\n\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Doze relíquias, doze histórias. Onze delas escondem uma forma mais forte, que só desperta para quem prova ser digno.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Cumpra a prova de uma relíquia carregando a forma normal dela, e ela evolui sozinha.",
+              "color": "dark_gray",
+              "italic": true
+            }
+          ],
+          [
+            {
+              "text": "Como ler\n\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Cada relíquia tem 3 páginas: o que ela faz, a evolução com a prova, e as Bindings.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Agache segurando a relíquia normal pra ver o progresso da prova.\n\n",
+              "color": "dark_gray"
+            },
+            {
+              "text": "Bindings: só nas evoluídas. Segure a relíquia e use o comando da página (set 4 abre a tela de escolha).",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Relíquias\n\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Machado de Batalha do Hastor\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 4
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Espada do Vampiro\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 7
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Totem do Lobisomem\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 10
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Membrana Espectral\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 13
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Espada do Guloso\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 16
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Pé de Bonnir\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 19
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Grito de Ferrun\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 22
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Bio-Catalisador\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 25
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Fúria de Zeus\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 28
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Chip-Mestre\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 31
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Varinha do Inferno\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 34
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            },
+            {
+              "text": "Coração de Aeralin\n",
+              "color": "dark_blue",
+              "underlined": false,
+              "click_event": {
+                "action": "change_page",
+                "page": 37
+              },
+              "hover_event": {
+                "action": "show_text",
+                "value": "Ir para a página"
+              }
+            }
+          ],
+          [
+            {
+              "text": "Machado de Batalha do Hastor\n\n",
+              "color": "gold",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Na mão: Força I, mas sua vida máxima cai para 6 corações.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Desconhecida.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Desconhecida.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Desconhecidas.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Nem os deuses sabem o que este machado esconde.",
+              "color": "dark_gray",
+              "italic": true
+            }
+          ],
+          [
+            {
+              "text": "Espada do Vampiro\n\n",
+              "color": "dark_red",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "A cada 3 golpes, você rouba vida e se cura.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Clique direito: Sede de Sangue por 60 s. Rouba vida a cada 2 golpes, mas o sangue te corrói (Murchar). Recarga: 6 min.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Roube vida 60 vezes com a espada normal.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Recarga 1 min menor\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Velocidade III na Sede de Sangue\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Força II na Sede de Sangue\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Espada_Do_Vampiro",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Totem do Lobisomem\n\n",
+              "color": "dark_gray",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Carregando. Noite: 15 corações, Força e Velocidade. Dia: 6,5 corações, Fraqueza e Lentidão.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Noite: 20 corações, Força e Velocidade. Dia: 8 corações. Clique direito: Caçada. Quem estiver a 10 blocos fica lento e você ganha Velocidade III por 20 s. Recarga: 60 s.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Mate 20 criaturas em noites de lua cheia carregando o totem.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Visão noturna sempre\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Caçada que pega alguém, de dia: 22,5 corações, Força e Velocidade por 30 s\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Caçada que pega alguém, de noite: 20 corações, Força II e Velocidade II por 30 s\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Totem_do_Lobisomem",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Membrana Espectral\n\n",
+              "color": "dark_gray",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Clique direito: invisível por 60 s. Ao reaparecer, você brilha por 3 s. Recarga: 4 min.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Segurando a evoluída, a invisibilidade dura 75 s.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Mate 15 Phantoms carregando a membrana.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Quem estiver perto leva dano quando você reaparece\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Velocidade II enquanto invisível\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Recarga menor\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Membrana_Espectral",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Espada do Guloso\n\n",
+              "color": "green",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "A cada 6 golpes, você fica saciado.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Clique direito: Fome Insaciável. Players a 10 blocos perdem quase toda a fome, e você se sacia. Recarga: 105 s.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Coma 30 fatias de bolo carregando a espada.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Recarga de 75 s\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "A fome causada fica ainda mais forte\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Também causa 5 de dano\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Espada_Do_Guloso",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Pé de Bonnir\n\n",
+              "color": "green",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Carregando: Velocidade II, Super pulo II e Pressa II.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Clique direito no chão: dash de uns 5 blocos pra frente. Recarga: 3 s.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Corra 5 km carregando o pé.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Recarga do dash de 1,5 s\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Dash de uns 8 blocos\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Velocidade IV por 4 s depois do dash\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Pe_De_Bonnir",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Grito de Ferrun\n\n",
+              "color": "dark_gray",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Tocar: Resistência III por 10 s. Recarga: 25 s.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "O grito também atordoa os players a até 5 blocos por 2 s.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Resista a 100 pontos de vida (50 corações) de dano carregando o chifre.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Resistência I sempre\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "A Resistência do grito dura 15 s\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "O atordoamento causa 5 de dano\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Grito_De_Ferrun",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Bio-Catalisador\n\n",
+              "color": "dark_aqua",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Clique direito: rouba o poder do player mais perto (até 3 blocos) que segura uma relíquia (Pé de Bonnir, Grito de Ferrun, Coração de Aeralin ou Machado do Hastor) por 60 s. Recarga: 15 s.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "O roubo também cega a vítima por 10 s.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Roube o poder de outros players 8 vezes com o Bio normal.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Rouba de até 5 blocos\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Rouba só de muito perto, mas os efeitos vêm no nível II\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "A vítima fica com fome\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Bio_Catalizador",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Fúria de Zeus\n\n",
+              "color": "gold",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "A cada 3 usos da lança, cai um raio 7 blocos à sua frente.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "O raio cai a cada 2 usos.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Invoque 40 raios com a lança normal.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Raio extra em todos a até 10 blocos\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Velocidade II ao lançar o raio\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Força I ao lançar o raio\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Furia_de_Zeus",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Chip-Mestre\n\n",
+              "color": "dark_aqua",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Clique direito: Varredura. Brilho até 25 blocos, Lentidão até 15 e Cegueira até 7. Recarga: 40 s.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Varredura maior: 30, 20 e 10 blocos.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Detecte 250 alvos com a Varredura do chip normal.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Só cegueira, até 25 blocos\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Só lentidão, até 25 blocos\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Também causa dano até 10 blocos\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Chip_Mestre",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Varinha do Inferno\n\n",
+              "color": "dark_red",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Aspecto Flamejante III e Repulsão IV. Na mão: Resistência ao fogo.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Clique direito: Inferno. Os players a até 15 blocos queimam por 9 s. Recarga: 55 s.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Mate 20 Blazes carregando a varinha.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Ficar na lava regenera sua vida\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "O Inferno alcança 20 blocos\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "O Inferno também cega\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Varinha_Infernal",
+              "color": "dark_gray"
+            }
+          ],
+          [
+            {
+              "text": "Coração de Aeralin\n\n",
+              "color": "dark_aqua",
+              "bold": true
+            },
+            {
+              "text": "Normal\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Carregando: Regeneração II quase sem parar.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Evolução\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Clique direito: Espírito de Aeralin, Regeneração III por 10 s. Recarga: 40 s.\n\n",
+              "color": "black"
+            },
+            {
+              "text": "Prova\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Cure 3 aldeões zumbis carregando o coração.",
+              "color": "black"
+            }
+          ],
+          [
+            {
+              "text": "Bindings\n",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "1: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "Recarga de 35 s\n",
+              "color": "black"
+            },
+            {
+              "text": "2: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "O Espírito também cura na hora\n",
+              "color": "black"
+            },
+            {
+              "text": "3: ",
+              "color": "dark_purple",
+              "bold": true
+            },
+            {
+              "text": "O Espírito também dá super pulo\n",
+              "color": "black"
+            },
+            {
+              "text": "\n/trigger Ligamento_Coracao_de_Aeralin",
+              "color": "dark_gray"
+            }
+          ]
+        ],
+        "resolved": true
+      },
+      "minecraft:custom_name": {
+        "text": "Grimório das Relíquias",
+        "color": "dark_purple",
+        "bold": true,
+        "italic": false
+      },
+      "minecraft:lore": [
+        {
+          "text": "Explica as 12 relíquias e as provas",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "que despertam a forma evoluída delas.",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "Grimorio": true
+      }
+    }
+  }
+}

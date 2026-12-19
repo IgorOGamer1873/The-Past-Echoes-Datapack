@@ -1,2 +1,3 @@
-execute as @s at @s if score @s GulosoA matches ..0 run function items:guloso/ativa/ativa2
 advancement revoke @s only items:gulosoa
+execute if score @s GulosoA matches 1.. run return run function items:fx/espera {nome:"Espada do Guloso",cor:"green",obj:"GulosoA"}
+execute at @s run function items:guloso/ativa/ativa2

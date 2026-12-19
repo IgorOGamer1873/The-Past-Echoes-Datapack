@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "items:skarp_lamina",
+    "items:forma_corte",
+    "items:forma_magia"
+  ]
+}

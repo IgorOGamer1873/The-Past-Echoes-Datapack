@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": "minecraft:fire_charge",
+    "R": "minecraft:blaze_rod",
+    "A": "minecraft:bow"
+  },
+  "pattern": [
+    "FRF",
+    "RAR",
+    "FRF"
+  ],
+  "result": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Arco da Chama",
+        "color": "red",
+        "italic": false,
+        "bold": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Artificial · Fogo",
+          "color": "red",
+          "italic": false,
+          "bold": true
+        },
+        {
+          "text": "A flecha deixa um rastro de fogo",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "quando passa perto do chão.",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "Art": true,
+        "ArtFogo": true
+      },
+      "minecraft:enchantments": {
+        "minecraft:flame": 3
+      }
+    }
+  }
+}

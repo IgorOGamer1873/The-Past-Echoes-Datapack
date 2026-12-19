@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "totem": {
+      "trigger": "minecraft:used_totem"
+    }
+  },
+  "rewards": {
+    "function": "items:cristal/arma/ls_outro_totem"
+  }
+}

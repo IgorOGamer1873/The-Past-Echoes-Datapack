@@ -1,0 +1,17 @@
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~-1 ~ ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~ ~ ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~ ~ ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~1 ~ ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~1 ~ ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~ ~1 ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~ ~1 ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~1 ~1 ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=marker,tag=ArtTronco,distance=..0.4] run function items:art/madeira/marcar

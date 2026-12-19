@@ -1,0 +1,17 @@
+particle squid_ink ~ ~0.2 ~ 1.2 0 1.2 0.01 3
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~2.50 ~0.15 ~0.00 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~2.31 ~0.15 ~0.96 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~1.77 ~0.15 ~1.77 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~0.96 ~0.15 ~2.31 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~0.00 ~0.15 ~2.50 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~-0.96 ~0.15 ~2.31 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~-1.77 ~0.15 ~1.77 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~-2.31 ~0.15 ~0.96 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~-2.50 ~0.15 ~0.00 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~-2.31 ~0.15 ~-0.96 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~-1.77 ~0.15 ~-1.77 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~-0.96 ~0.15 ~-2.31 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~-0.00 ~0.15 ~-2.50 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~0.96 ~0.15 ~-2.31 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~1.77 ~0.15 ~-1.77 0 0 0 0 1
+particle dust{color:[0.25,0.0,0.35],scale:1.6} ~2.31 ~0.15 ~-0.96 0 0 0 0 1

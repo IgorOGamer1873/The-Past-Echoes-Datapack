@@ -1,0 +1,2 @@
+# Cristal -> Chip-Mestre Evoluído
+give @s minecraft:light_blue_dye[custom_model_data={strings:["metamorfo"]},minecraft:custom_data={MM:1b,IE:1b,E:1b},minecraft:consumable={consume_seconds:1000000000},minecraft:custom_name={"bold":true,"text":"Chip-Mestre Evoluído","color":"aqua"},lore=[{"bold":true,"color":"aqua","text":"Vindo de uma IA extremamente avançada."},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}]] 1

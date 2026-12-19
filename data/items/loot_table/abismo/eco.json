@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": "{EcoPassado:1b}",
+                "minecraft:item_model": "tpe:eco_passado",
+                "minecraft:custom_name": {
+                  "text": "Fragmento de Eco do Passado",
+                  "color": "gray",
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "Um pedaço do Abismo que ainda lembra",
+                    "color": "dark_gray",
+                    "italic": true
+                  },
+                  {
+                    "text": "de tudo que já existiu.",
+                    "color": "dark_gray",
+                    "italic": true
+                  }
+                ],
+                "minecraft:rarity": "uncommon"
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:killed_by_player"
+          },
+          {
+            "type": "minecraft:random_chance_with_enchanted_bonus",
+            "enchantment": "minecraft:looting",
+            "unenchanted_chance": 0.08,
+            "enchanted_chance": {
+              "type": "minecraft:linear",
+              "base": 0.11,
+              "per_level_above_first": 0.03
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "color": "dark_purple",
+    "text": "A Lança da Skarp",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "O Hastor amoleceu. Eu não."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "A minha lança é o coração que eu arranquei do Zayros. Ela tem fome. Por que eu soltaria ela na sua mão?"
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": {
+        "color": "gray",
+        "italic": true,
+        "text": "Convença Skarp."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "color": "dark_purple",
+        "text": "\"Pra destruir quem estiver na minha frente.\""
+      },
+      "width": 310,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 381"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_purple",
+        "text": "\"Porque você me deve. Eu passei pelo seu teste.\""
+      },
+      "width": 310,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 382"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_purple",
+        "text": "\"Pra que o que sobrou do Zayros lute contra tudo o que ele foi.\""
+      },
+      "width": 310,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 383"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

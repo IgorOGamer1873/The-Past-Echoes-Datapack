@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "O Abismo",
+    "color": "gray",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "O Abismo é a primeira coisa que nasceu no universo 18. O nada onde o tudo surgiu."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "A luz do Hastor, o meu vazio, as relíquias, até o Zayros: tudo saiu daqui. E tudo que cai, volta pra cá como eco."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Ninguém sabe o fundo. Eu nunca quis saber."
+        }
+      ]
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Voltar",
+      "color": "gray"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "items:abismo/skarp"
+    }
+  }
+}

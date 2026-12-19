@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:equipment": {
+      "mainhand": {
+        "items": "minecraft:diamond_axe",
+        "predicates": { "minecraft:custom_data": "{Sac:1b}" }
+      }
+    }
+  }
+}

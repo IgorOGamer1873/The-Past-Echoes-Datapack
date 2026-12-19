@@ -1,0 +1,132 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "color": "light_purple",
+    "text": "Convencer os dois",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Hastor: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Nos unir de novo? Da última vez foi pra matar Zayros."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "E funcionou. Mas eu não viro metade de ninguém por qualquer motivo."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gray",
+          "text": "Os dois precisam concordar. Por que você precisa de Maeron?",
+          "italic": true
+        }
+      ],
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "color": "gold",
+        "text": "\"Preciso de proteção.\""
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 31"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_purple",
+        "text": "\"Preciso destruir meus inimigos.\""
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 32"
+      }
+    },
+    {
+      "label": {
+        "color": "light_purple",
+        "text": "\"Preciso proteger quem eu amo e derrubar quem ameaça eles.\""
+      },
+      "width": 310,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 33"
+      }
+    },
+    {
+      "label": {
+        "color": "dark_red",
+        "text": "\"Preciso que vocês dominem-me.\"",
+        "bold": true
+      },
+      "width": 310,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 35"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Virar Maeron de verdade, com o Domínio de Maeron, pelo tempo que escolher."
+      }
+    },
+    {
+      "label": {
+        "color": "dark_red",
+        "text": "\"Preciso da força que vocês tinham na guerra final.\""
+      },
+      "width": 310,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 37"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Convencer os dois a emprestarem a Clava de Hastor e a Lança da Skarp: o Dominem-me com a clava e a lança no lugar do machado e da espada."
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

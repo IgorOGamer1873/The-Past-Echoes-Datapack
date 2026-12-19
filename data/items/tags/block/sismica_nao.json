@@ -1,0 +1,39 @@
+{
+  "values": [
+    "minecraft:furnace",
+    "minecraft:blast_furnace",
+    "minecraft:smoker",
+    "minecraft:dispenser",
+    "minecraft:dropper",
+    "minecraft:hopper",
+    "minecraft:brewing_stand",
+    "minecraft:ender_chest",
+    "minecraft:spawner",
+    "minecraft:enchanting_table",
+    "minecraft:lodestone",
+    "minecraft:respawn_anchor",
+    "minecraft:obsidian",
+    "minecraft:crying_obsidian",
+    "minecraft:beacon",
+    "minecraft:conduit",
+    "minecraft:bell",
+    "#minecraft:anvil",
+    "#minecraft:shulker_boxes",
+    {
+      "id": "minecraft:trial_spawner",
+      "required": false
+    },
+    {
+      "id": "minecraft:vault",
+      "required": false
+    },
+    {
+      "id": "minecraft:crafter",
+      "required": false
+    },
+    {
+      "id": "minecraft:heavy_core",
+      "required": false
+    }
+  ]
+}

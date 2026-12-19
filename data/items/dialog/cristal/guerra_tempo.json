@@ -1,0 +1,185 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "color": "dark_red",
+    "text": "A Guerra Final",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Hastor: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Então a clava é sua. Segure o clique direito e deixe a força ancestral sair."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "E a lança. Cada golpe dela come a vida de quem você acertar."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "light_purple",
+          "text": "Maeron: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Eu volto a existir dentro de você, como na guerra final: a clava, a lança e o domínio sobre tudo perto de você."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": {
+        "color": "gold",
+        "text": "Domínio de Maeron · corpo de Maeron · poder de Maeron · Clava: poderes de Hastor, Raio Ancestral e Terremoto Ancestral · Lança: poderes de Skarp, Espinhos Famintos e Juízo da Guerra"
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": {
+        "color": "gray",
+        "italic": true,
+        "text": "Escolha por quanto tempo. A recarga é 5x o tempo escolhido."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "color": "gold",
+        "text": "1 minuto",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 301"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 5 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "2 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 302"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 10 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "3 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 303"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 15 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "5 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 305"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 25 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "10 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 310"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 50 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "15 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 315"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 75 min"
+      }
+    }
+  ],
+  "columns": 3,
+  "exit_action": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

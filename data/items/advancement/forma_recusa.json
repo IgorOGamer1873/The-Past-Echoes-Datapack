@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "totem": {
+      "trigger": "minecraft:used_totem",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:diamond_axe",
+            "minecraft:netherite_sword"
+          ],
+          "predicates": {
+            "minecraft:custom_data": "{Forma:1b}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "items:forma/dominio/recusa"
+  }
+}

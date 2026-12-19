@@ -1,5 +1,3 @@
-tellraw @s {text:"O que as Bindings desse item faz?"}
-tellraw @s {text:"Binding 1: Night Vision"}
-tellraw @s {text:"Binding 2: Efeitos de dia na ativa"}
-tellraw @s {text:"Binding 3: Efeitos de noite na ativa"}
+dialog show @s items:binds/lobisomem
 scoreboard players set @s Ligamento_Totem_do_Lobisomem 0
+execute at @s run playsound ui.button.click player @s ~ ~ ~ 0.5 1.2

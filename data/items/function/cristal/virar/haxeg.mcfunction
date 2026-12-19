@@ -1,0 +1,2 @@
+# Cristal -> Machado de Batalha do Hastor
+give @s diamond_axe[custom_model_data={strings:["metamorfo"]},custom_data={Sac:1b,IE:1b},custom_name={"bold":true,"color":"dark_red","italic":false,"text":"Machado de Batalha do Hastor"},unbreakable={},lore=[{"bold":true,"color":"dark_red","text":"Vindo do herói que fez o vilão surgir."},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}]] 1

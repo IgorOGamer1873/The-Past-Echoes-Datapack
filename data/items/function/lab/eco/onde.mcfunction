@@ -1,0 +1,1 @@
+tellraw @s {color:"gray",italic:true,text:"Onde achar: o Fosso dos Ecos, no Abismo, dá fragmentos a cada vitória (com um tempo de espera). As criaturas do Abismo às vezes deixam cair. Fora do Abismo eles não existem."}

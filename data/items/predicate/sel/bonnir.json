@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:equipment": {
+      "mainhand": {
+        "items": "minecraft:rabbit_foot",
+        "predicates": { "minecraft:custom_data": "{Bonnir:1b}" }
+      }
+    }
+  }
+}

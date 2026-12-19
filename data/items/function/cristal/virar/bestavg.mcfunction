@@ -1,0 +1,2 @@
+# Cristal -> Coração de Zayros
+give @s black_dye[custom_model_data={strings:["metamorfo"]},custom_name={"text":"Coração de Zayros","color":"black","bold":true,"italic":false},minecraft:custom_data={BVoid:1b,IE:1b},consumable={consume_seconds:1000000000},lore=[{"bold":true,"color":"black","text":"Vindo apenas do Vazio puro e da destruição."},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}]] 1

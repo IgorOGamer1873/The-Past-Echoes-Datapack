@@ -1,0 +1,2 @@
+$execute if items entity @s weapon.mainhand compass[custom_data~{BussolaEcos:1b}] run item modify entity @s weapon.mainhand {type:"minecraft:set_components",components:{"minecraft:lodestone_tracker":{target:{dimension:"$(d)",pos:[I;$(x),$(y),$(z)]},tracked:false}}}
+$execute if items entity @s weapon.offhand compass[custom_data~{BussolaEcos:1b}] run item modify entity @s weapon.offhand {type:"minecraft:set_components",components:{"minecraft:lodestone_tracker":{target:{dimension:"$(d)",pos:[I;$(x),$(y),$(z)]},tracked:false}}}

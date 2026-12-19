@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Varinha do Inferno",color:"dark_red",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_varinha"},color:"white"},{text:" / 20 Blazes",color:"gray"}]

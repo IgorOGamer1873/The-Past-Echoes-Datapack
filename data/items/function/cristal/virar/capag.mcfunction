@@ -1,0 +1,2 @@
+# Cristal -> Membrana Espectral Evoluída
+give @s phantom_membrane[custom_model_data={strings:["metamorfo"]},minecraft:custom_name={"bold":true,"color":"#8C8C8C","text":"Membrana Espectral Evoluída"},minecraft:consumable={consume_seconds:1000000000},minecraft:custom_data={Esp:1b,IE:1b,E:1b},lore=[{"bold":true,"color":"#8C8C8C","text":"Vindo de um espectro que ficava invisível."},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}]] 1

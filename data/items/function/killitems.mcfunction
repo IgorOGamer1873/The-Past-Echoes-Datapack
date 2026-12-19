@@ -1,1 +1,1 @@
-kill @e[type=item,nbt={Item:{components:{"minecraft:custom_data":{IE:1b}}}},distance=..1]
+execute as @e[type=item,distance=..1] if items entity @s contents *[custom_data~{IE:1b}] run kill @s

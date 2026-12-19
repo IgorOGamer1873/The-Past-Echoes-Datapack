@@ -8,3 +8,4 @@ function items:bindtriggers/bio
 function items:bindtriggers/chipm
 function items:bindtriggers/aeralinb
 function items:bindtriggers/zeusb
+function items:bindtriggers/capab

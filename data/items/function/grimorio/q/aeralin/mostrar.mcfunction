@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Coração de Aeralin",color:"aqua",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_aeralin"},color:"white"},{text:" / 3 aldeões curados",color:"gray"}]

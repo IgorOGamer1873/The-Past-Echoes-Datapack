@@ -1,0 +1,94 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "color": "gold",
+    "text": "Maeron, o Primeiro",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "light_purple",
+          "text": "Maeron: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Te dou a luz e o vazio, juntos, por 5 minutos. Ou, se as minhas metades te conhecem, meu próprio corpo."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "yellow",
+          "text": "Luz: cura total · +10 corações · Absorção V · Resistência IV · Regeneração III"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "light_purple",
+          "text": "Vazio: Força IV · +8 de dano · Velocidade III · Pressa III · Super pulo II"
+        }
+      ],
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "color": "gold",
+        "text": "Aceitar o poder de Maeron",
+        "bold": true
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 34"
+      },
+      "tooltip": {
+        "color": "gray",
+        "text": "5 minutos · recarga de 12 minutos"
+      }
+    },
+    {
+      "label": {
+        "color": "light_purple",
+        "text": "⚔ Ser como Maeron",
+        "bold": true
+      },
+      "width": 260,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 36"
+      },
+      "tooltip": {
+        "color": "gray",
+        "text": "Corpo de Maeron + ataques do Hastor e da Skarp + poder · 5 min · recarga de 20 min"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "color": "gray",
+      "text": "Sair da mente de Maeron"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 9"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

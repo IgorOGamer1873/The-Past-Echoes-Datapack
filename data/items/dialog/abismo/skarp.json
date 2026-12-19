@@ -1,0 +1,90 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Skarp",
+    "color": "dark_purple",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Então você achou a Fenda. Bem-vindo ao Abismo."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Foi daqui que eu vim. Antes de ser a Skarp, antes da espada, antes do Zayros... eu era só mais uma coisa que o Abismo cuspiu."
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "\"O que é o Abismo?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:abismo/skarp_oque"
+      }
+    },
+    {
+      "label": {
+        "text": "\"O que tem pra fazer aqui?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:abismo/skarp_fazer"
+      }
+    },
+    {
+      "label": {
+        "text": "\"Como eu saio daqui?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:abismo/skarp_sair"
+      }
+    },
+    {
+      "label": {
+        "text": "\"É perigoso?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:abismo/skarp_perigo"
+      }
+    }
+  ],
+  "columns": 1,
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "entrou": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "items:grimorio"
+    ]
+  }
+}

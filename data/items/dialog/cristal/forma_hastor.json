@@ -1,0 +1,82 @@
+{
+  "type": "minecraft:confirmation",
+  "title": {
+    "color": "gold",
+    "text": "Ser como Hastor",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Hastor: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Você usou bem a minha luz. Te empresto meu corpo e meu machado por cinco minutos."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "yellow",
+          "text": "Corpo de Hastor · Luz de Hastor · Machado de Luz com os ataques dele:"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Investida de Luz · Julgamento · Lanças de Luz · Escudo de Luz (parry)"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gray",
+          "text": "Recarga do cristal: 15 minutos",
+          "italic": true
+        }
+      ],
+      "width": 320
+    }
+  ],
+  "yes": {
+    "label": {
+      "color": "gold",
+      "text": "Aceitar o corpo de Hastor",
+      "bold": true
+    },
+    "width": 180,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 51"
+    }
+  },
+  "no": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 120,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

@@ -1,0 +1,10 @@
+playsound entity.player.attack.sweep player @a[distance=..24] ~ ~ ~ 1 0.7
+execute rotated 0 0 run particle sweep_attack ^ ^1 ^2.5 0 0 0 0 1 force @a[distance=..48]
+execute rotated 45 0 run particle sweep_attack ^ ^1 ^2.5 0 0 0 0 1 force @a[distance=..48]
+execute rotated 90 0 run particle sweep_attack ^ ^1 ^2.5 0 0 0 0 1 force @a[distance=..48]
+execute rotated 135 0 run particle sweep_attack ^ ^1 ^2.5 0 0 0 0 1 force @a[distance=..48]
+execute rotated 180 0 run particle sweep_attack ^ ^1 ^2.5 0 0 0 0 1 force @a[distance=..48]
+execute rotated 225 0 run particle sweep_attack ^ ^1 ^2.5 0 0 0 0 1 force @a[distance=..48]
+execute rotated 270 0 run particle sweep_attack ^ ^1 ^2.5 0 0 0 0 1 force @a[distance=..48]
+execute rotated 315 0 run particle sweep_attack ^ ^1 ^2.5 0 0 0 0 1 force @a[distance=..48]
+execute as @e[type=!#items:nao_alvo,tag=!FormaDono,tag=!FormaCorpo,tag=!CristalNPC,distance=..3.5] run damage @s 6 items:forma_corte by @a[tag=FormaDono,limit=1]

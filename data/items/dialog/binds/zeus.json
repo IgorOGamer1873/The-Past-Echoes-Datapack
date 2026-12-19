@@ -1,0 +1,85 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Bindings · Fúria de Zeus",
+    "color": "gold",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 300,
+      "contents": {
+        "text": "Escolha uma binding. Só uma fica ativa por vez, e ela some se o item sair do seu inventário.",
+        "color": "gray"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": [
+        {
+          "text": "1 · ",
+          "color": "gold",
+          "bold": true
+        },
+        {
+          "text": "Raio extra em todos a até 10 blocos",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Furia_de_Zeus set 1"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "2 · ",
+          "color": "gold",
+          "bold": true
+        },
+        {
+          "text": "Velocidade ao lançar o raio",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Furia_de_Zeus set 2"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "3 · ",
+          "color": "gold",
+          "bold": true
+        },
+        {
+          "text": "Força ao lançar o raio",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Furia_de_Zeus set 3"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "text": "Fechar",
+      "color": "gray"
+    },
+    "width": 150
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

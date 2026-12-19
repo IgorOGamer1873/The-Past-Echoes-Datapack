@@ -1,0 +1,2 @@
+# Cristal -> Grito De Ferrun Evoluído
+give @s goat_horn[custom_model_data={strings:["metamorfo"]},instrument="minecraft:ponder_goat_horn",custom_data={Horn:1b,IE:1b,E:1b},custom_name={"bold":true,"color":"dark_gray","italic":false,"text":"Grito De Ferrun Evoluído"},lore=[{"bold":true,"color":"dark_gray","text":"Representa o último grito de um Forte Golem."},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}]] 1

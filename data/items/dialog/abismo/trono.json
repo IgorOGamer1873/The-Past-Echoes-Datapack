@@ -1,0 +1,117 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Trono de Maeron",
+    "color": "light_purple",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "light_purple",
+          "text": "Maeron: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Você chegou ao fundo. O que quer do Trono?"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "Teste de Hastor (Arena da Luz)",
+        "color": "gold"
+      },
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger AbTrono set 1"
+      },
+      "tooltip": {
+        "text": "Precisa: Coração do Berserker. Prêmio: Coração de Zayros.",
+        "color": "gray"
+      }
+    },
+    {
+      "label": {
+        "text": "Teste de Skarp (Arena do Vazio)",
+        "color": "dark_purple"
+      },
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger AbTrono set 2"
+      },
+      "tooltip": {
+        "text": "Precisa: Machado de Batalha do Hastor. Prêmio: Espada Vazia.",
+        "color": "gray"
+      }
+    },
+    {
+      "label": {
+        "text": "Deus Hastor (Arena da Luz)",
+        "color": "gold"
+      },
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger AbTrono set 3"
+      },
+      "tooltip": {
+        "text": "Precisa: Coração de Zayros + missão A Forja Ancestral. O coração vira a Clava de Hastor.",
+        "color": "gray"
+      }
+    },
+    {
+      "label": {
+        "text": "Deusa Skarp (Arena do Vazio)",
+        "color": "dark_purple"
+      },
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger AbTrono set 4"
+      },
+      "tooltip": {
+        "text": "Precisa: Espada Vazia + missão A Fome do Vazio. A espada vira a Lança da Skarp.",
+        "color": "gray"
+      }
+    },
+    {
+      "label": {
+        "text": "Missões dos deuses",
+        "color": "white"
+      },
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger AbTrono set 5"
+      }
+    },
+    {
+      "label": {
+        "text": "Provas e entregas de Maeron",
+        "color": "light_purple"
+      },
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger AbTrono set 6"
+      },
+      "tooltip": {
+        "text": "Digno: as provas. Determinado: os 13 itens.",
+        "color": "gray"
+      }
+    }
+  ],
+  "columns": 1,
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

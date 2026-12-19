@@ -1,0 +1,2 @@
+execute as @a unless items entity @s container.* phantom_membrane[custom_data={Esp:1b,IE:1b,E:1b}] run scoreboard players reset @s Ligamento_Membrana_Espectral
+execute as @a[tag=TemBind] if items entity @s weapon.mainhand phantom_membrane[custom_data={Esp:1b,IE:1b,E:1b}] run scoreboard players enable @s Ligamento_Membrana_Espectral

@@ -1,0 +1,127 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "IgorOGamer1873",
+    "color": "red",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Seja bem-vindo ao The Past Echoes! Espero que aproveite a experiência e o servidor."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Sobreviva, cace, explore e evolua. Não só suas armas: também suas relíquias e você mesmo."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Desbrave esse mundo pós-guerra e entenda essa história."
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "\"Que guerra foi essa?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:spawn/mundo"
+      }
+    },
+    {
+      "label": {
+        "text": "\"O que são relíquias?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:spawn/reliquias"
+      }
+    },
+    {
+      "label": {
+        "text": "\"O que eu faço primeiro?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:spawn/fazer"
+      }
+    },
+    {
+      "label": {
+        "text": "\"Tem alguma regra?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:spawn/regras"
+      }
+    },
+    {
+      "label": {
+        "text": "\"E quem é você?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:spawn/quem"
+      }
+    },
+    {
+      "label": {
+        "text": "Bora!",
+        "color": "gold"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger IgorFala set 99"
+      }
+    }
+  ],
+  "columns": 1,
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

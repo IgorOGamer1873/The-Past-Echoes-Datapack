@@ -1,1 +1,0 @@
-execute as @s at @s run function items:aaxe/binds/b1/b12

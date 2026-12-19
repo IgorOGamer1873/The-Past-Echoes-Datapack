@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "using_item": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:amethyst_shard",
+          "predicates": { "minecraft:custom_data": "{Cristal:1b}" }
+        }
+      }
+    }
+  },
+  "rewards": { "function": "items:cristal/usar" }
+}

@@ -1,0 +1,2 @@
+scoreboard players set #i DHB_tmp 0
+function items:bosses/deushastor/h/lancas/raio_passo

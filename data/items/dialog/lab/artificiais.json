@@ -1,0 +1,75 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "Itens artificiais",
+    "color": "red",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Cinco elementos: Madeira, Fogo, Terra, Metal e Água. Cada um virou uma ferramenta."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Não têm alma como as relíquias, mas qualquer um pode fazer. As receitas estão nos pedestais."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": {
+        "color": "gray",
+        "italic": true,
+        "text": "Machado Vivo · Arco da Chama · Picareta Sísmica · Tridente Magnético · Lança da Maré"
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Fique à vontade pra copiar. Ciência é pra ser compartilhada!"
+        }
+      ]
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Voltar",
+      "color": "gray"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "items:lab/igor"
+    }
+  }
+}

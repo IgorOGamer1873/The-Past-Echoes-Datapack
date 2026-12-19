@@ -1,0 +1,85 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Bindings · Pé de Bonnir",
+    "color": "green",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 300,
+      "contents": {
+        "text": "Escolha uma binding. Só uma fica ativa por vez, e ela some se o item sair do seu inventário.",
+        "color": "gray"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": [
+        {
+          "text": "1 · ",
+          "color": "green",
+          "bold": true
+        },
+        {
+          "text": "Recarga do dash pela metade (1,5 s)",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Pe_De_Bonnir set 1"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "2 · ",
+          "color": "green",
+          "bold": true
+        },
+        {
+          "text": "Dash bem mais longo",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Pe_De_Bonnir set 2"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "3 · ",
+          "color": "green",
+          "bold": true
+        },
+        {
+          "text": "Velocidade IV por 4 s depois do dash",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Pe_De_Bonnir set 3"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "text": "Fechar",
+      "color": "gray"
+    },
+    "width": 150
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

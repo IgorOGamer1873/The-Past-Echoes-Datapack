@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:set_damage",
+  "add": true,
+  "damage": {
+    "type": "minecraft:mul",
+    "inputs": [
+      {
+        "type": "minecraft:from_int",
+        "input": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#gasto"
+          },
+          "score": "ArtTmp"
+        }
+      },
+      -0.0007
+    ]
+  }
+}

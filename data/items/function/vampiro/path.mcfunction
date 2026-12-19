@@ -1,9 +1,7 @@
-execute as @a if score @s VampA matches 6000.. run function items:vampiro/ativa/ativa3
+execute as @a[scores={VampA=6000..}] run function items:vampiro/ativa/ativa3
 execute as @a unless score @s VampA matches -10.. run scoreboard players set @s VampA 0
-execute as @a if score @s VampA matches 0.. run scoreboard players remove @s VampA 1
-execute as @a if score @s VampA matches 0 run tellraw @s {"bold":true,"color":"dark_red","text":"Espada do Vampiro carregada!"}
+scoreboard players remove @a[scores={VampA=1..}] VampA 1
+execute as @a[scores={VampA=1}] if items entity @s container.* iron_sword[custom_data~{Vamp:1b}] run function items:fx/pronto {nome:"Espada do Vampiro",cor:"dark_red"}
 function items:vampiro/vampiroevol
 function items:vampiro/tbinds/tbinds
-execute as @a unless entity @s[scores={VI=-10..}] run scoreboard players set @s VI 0
-scoreboard players remove @a[scores={VI=0..}] VI 1
-tellraw @a[scores={VI=0}] {bold:true,color:dark_red,text:"Varinha Infernal recarregada!"}
+scoreboard players set @a[scores={VampHit=1..}] VampHit 0

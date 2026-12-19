@@ -1,0 +1,85 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Bindings · Varinha do Inferno",
+    "color": "dark_red",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 300,
+      "contents": {
+        "text": "Escolha uma binding. Só uma fica ativa por vez, e ela some se o item sair do seu inventário.",
+        "color": "gray"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": [
+        {
+          "text": "1 · ",
+          "color": "dark_red",
+          "bold": true
+        },
+        {
+          "text": "Ficar na lava regenera sua vida",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Varinha_Infernal set 1"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "2 · ",
+          "color": "dark_red",
+          "bold": true
+        },
+        {
+          "text": "O Inferno alcança 20 blocos (era 15)",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Varinha_Infernal set 2"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "3 · ",
+          "color": "dark_red",
+          "bold": true
+        },
+        {
+          "text": "O Inferno também cega quem estiver perto",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Varinha_Infernal set 3"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "text": "Fechar",
+      "color": "gray"
+    },
+    "width": 150
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

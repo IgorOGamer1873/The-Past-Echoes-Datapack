@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "entrou": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "items:art_metal",
+      "items:art_fogo",
+      "items:art_agua",
+      "items:art_madeira",
+      "items:art_terra"
+    ]
+  }
+}

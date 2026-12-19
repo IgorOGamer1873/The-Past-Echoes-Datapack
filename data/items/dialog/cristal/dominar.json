@@ -1,0 +1,184 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "color": "dark_red",
+    "text": "Dominem-me",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "light_purple",
+          "text": "Maeron: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Eu volto a existir dentro de você. Corpo, luz, vazio e o domínio sobre tudo que existe perto de você."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "light_purple",
+          "text": "Maeron: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Mas quanto mais tempo eu fico, mais tempo o cristal leva pra se recompor."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "light_purple",
+          "text": "Domínio de Maeron · corpo de Maeron · todos os ataques · poder de Maeron"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Gravidade de deus · sem dano de queda · alcance e mineração divinos · aura que fere · recusa a morte 1x por minuto"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gray",
+          "text": "Escolha por quanto tempo. A recarga é 3x o tempo escolhido.",
+          "italic": true
+        }
+      ],
+      "width": 320
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "color": "gold",
+        "text": "1 minuto",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 201"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 3 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "2 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 202"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 6 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "3 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 203"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 9 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "5 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 205"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 15 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "10 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 210"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 30 min"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "15 minutos",
+        "bold": true
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 215"
+      },
+      "tooltip": {
+        "color": "red",
+        "text": "Recarga: 45 min"
+      }
+    }
+  ],
+  "columns": 3,
+  "exit_action": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

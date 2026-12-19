@@ -1,0 +1,2 @@
+# Cristal -> Espada do Guloso evoluida
+give @s minecraft:golden_sword[custom_model_data={strings:["metamorfo"]},unbreakable={},custom_name={"text":"Espada do Guloso evoluida","color":"green","bold":true,"italic":false},custom_data={Guloso:1b,IE:1b,E:1b},lore=[{"bold":true,"color":"green","text":"Vindo do ser mais esfomeado do universo."},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}],consumable={consume_seconds:1000000000}] 1

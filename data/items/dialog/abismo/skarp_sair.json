@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "Saindo",
+    "color": "gray",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "A Fenda aqui no Limiar te devolve pro mundo."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Se estiver longe, use o Retorno (/trigger Retorno). O Abismo te puxa de volta pra cá em 5 segundos, mas só se você ficar parado e ninguém te acertar."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "E se cair no vazio... ele te devolve pro último lugar marcado. Machucado."
+        }
+      ]
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Voltar",
+      "color": "gray"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "items:abismo/skarp"
+    }
+  }
+}

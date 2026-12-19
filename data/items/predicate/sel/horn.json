@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:equipment": {
+      "mainhand": {
+        "items": "minecraft:goat_horn",
+        "predicates": { "minecraft:custom_data": "{Horn:1b}" }
+      }
+    }
+  }
+}

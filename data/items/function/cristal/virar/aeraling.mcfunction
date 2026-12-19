@@ -1,0 +1,2 @@
+# Cristal -> Coração de Aeralin Evoluído
+give @s diamond[custom_model_data={strings:["metamorfo"]},enchantment_glint_override=true,custom_name={"text":"Coração de Aeralin Evoluído","color":"aqua","bold":true,"italic":false},consumable={consume_seconds:1000000000},custom_data={Aeralin:1b,IE:1b,E:1b},lore=[{"bold":true,"color":"aqua","text":"Dizem que nasceu do desejo de curar pertencente a um Ser Ancestral"},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}]] 1

@@ -1,0 +1,86 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "IgorOGamer1873",
+    "color": "red",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Opa, visita! Cuidado com os frascos. Bem-vindo ao meu laboratório."
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "\"Que lugar é esse?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:lab/lugar"
+      }
+    },
+    {
+      "label": {
+        "text": "\"O que são esses itens?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:lab/artificiais"
+      }
+    },
+    {
+      "label": {
+        "text": "\"Fragmentos de Eco do Passado...\"",
+        "color": "dark_aqua"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger IgorFala set 1"
+      }
+    },
+    {
+      "label": {
+        "text": "\"Quem é você?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:lab/quem"
+      }
+    },
+    {
+      "label": {
+        "text": "\"Qual é a sua história?\"",
+        "color": "gray"
+      },
+      "width": 280,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "items:lab/historia"
+      }
+    }
+  ],
+  "columns": 1,
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

@@ -1,0 +1,85 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Bindings · Membrana Espectral",
+    "color": "#8C8C8C",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 300,
+      "contents": {
+        "text": "Escolha uma binding. Só uma fica ativa por vez, e ela some se o item sair do seu inventário.",
+        "color": "gray"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": [
+        {
+          "text": "1 · ",
+          "color": "#8C8C8C",
+          "bold": true
+        },
+        {
+          "text": "Quem estiver perto leva dano quando você reaparece",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Membrana_Espectral set 1"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "2 · ",
+          "color": "#8C8C8C",
+          "bold": true
+        },
+        {
+          "text": "Velocidade enquanto estiver invisível",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Membrana_Espectral set 2"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "3 · ",
+          "color": "#8C8C8C",
+          "bold": true
+        },
+        {
+          "text": "Recarga menor",
+          "color": "white"
+        }
+      ],
+      "width": 300,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Ligamento_Membrana_Espectral set 3"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "text": "Fechar",
+      "color": "gray"
+    },
+    "width": 150
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "curou": {
+      "trigger": "minecraft:cured_zombie_villager"
+    }
+  },
+  "rewards": {
+    "function": "items:grimorio/q/aeralin_curou"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Altar de Maeron",
+    "color": "light_purple",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 300,
+      "contents": {
+        "text": "Para ser testado por Maeron, você precisa se provar digno (cumprindo as provas) e determinado (entregando os 13 itens: as 11 relíquias evoluídas, com binding, a Clava de Hastor e a Lança da Skarp). Os itens só voltam quando Maeron for vencido.",
+        "color": "gray"
+      }
+    }
+  ],
+  "columns": 1,
+  "can_close_with_escape": true,
+  "after_action": "close",
+  "actions": [
+    {
+      "label": {
+        "text": "Provas de Maeron",
+        "color": "gold"
+      },
+      "width": 240,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger MaeronAltar set 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Entregar a oferenda",
+        "color": "aqua"
+      },
+      "width": 240,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger MaeronAltar set 4"
+      }
+    },
+    {
+      "label": {
+        "text": "Entregar o item da mão",
+        "color": "light_purple"
+      },
+      "width": 240,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger MaeronAltar set 2"
+      }
+    },
+    {
+      "label": {
+        "text": "Itens entregues",
+        "color": "white"
+      },
+      "width": 240,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger MaeronAltar set 3"
+      }
+    }
+  ]
+}

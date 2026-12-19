@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "Laboratório",
+    "color": "red",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Depois da guerra sobrou muita coisa quebrada... e muita coisa pra entender."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Aqui eu estudo o que restou e tento recriar. As relíquias são ecos de quem lutou. Eu não consigo fazer ecos..."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": [
+        {
+          "color": "red",
+          "text": "IgorOGamer1873: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "...mas consigo fazer imitações bem decentes."
+        }
+      ]
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "Voltar",
+      "color": "gray"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "items:lab/igor"
+    }
+  }
+}

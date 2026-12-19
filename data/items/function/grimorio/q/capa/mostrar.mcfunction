@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Membrana Espectral",color:"gray",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_capa"},color:"white"},{text:" / 15 Phantoms",color:"gray"}]

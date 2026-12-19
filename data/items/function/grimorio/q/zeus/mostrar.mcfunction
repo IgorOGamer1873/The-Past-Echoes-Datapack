@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Fúria de Zeus",color:"gold",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_zeus"},color:"white"},{text:" / 40 raios",color:"gray"}]

@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Chip-Mestre",color:"aqua",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_chip"},color:"white"},{text:" / 250 alvos detectados",color:"gray"}]

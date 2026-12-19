@@ -1,0 +1,2 @@
+# Cristal -> Espada do Vampiro evoluída
+give @s minecraft:iron_sword[custom_model_data={strings:["metamorfo"]},unbreakable={},custom_name={"text":"Espada do Vampiro evoluída","color":"dark_red","bold":true,"italic":false},custom_data={Vamp:1b,IE:1b,E:1b},lore=[{"bold":true,"color":"dark_red","text":"Vindo do vampiro mais temido do universo."},{"italic":true,"color":"light_purple","text":"✦ Cristal metamorfado"}],consumable={consume_seconds:1000000000}] 1

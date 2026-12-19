@@ -1,5 +1,12 @@
-execute as @s if score @s[tag=!Besta,tag=!Berserker,tag=!LS] BerserkerT matches ..0 unless score @s PK matches 4.. run tag @s add Berserker
-execute as @s[tag=!Besta,tag=!Berserker,tag=!LS] if score @s BerserkerT matches ..0 if score @s PK matches 4.. run tag @s add Besta
-scoreboard players set @s DamageT 0
-execute as @s[tag=Besta] unless score @s BeastT matches 1.. run scoreboard players set @s BeastT 1800
 advancement revoke @s only items:berserkera
+execute if entity @s[tag=Berserker] run return 0
+execute if score @s BerserkerT matches 1.. run return run function items:fx/espera {nome:"Modo Berserker",cor:"dark_red",obj:"BerserkerT"}
+tag @s add Berserker
+# o dano tomado antes não conta mais (antes ele podia desligar assim que ligava)
+scoreboard players set @s DamageT 0
+scoreboard players set @s BerserkerD 0
+execute at @s run playsound entity.ravager.roar player @a[distance=..24] ~ ~ ~ 1 1.1
+execute at @s run playsound item.firecharge.use player @a[distance=..24] ~ ~ ~ 0.8 0.6
+execute at @s run particle lava ~ ~1 ~ 0.4 0.6 0.4 0 20
+execute at @s run particle angry_villager ~ ~2.2 ~ 0.3 0.1 0.3 0 4
+function items:fx/ativa {nome:"Modo Berserker",cor:"dark_red",txt:"· aguenta 5 corações de dano"}

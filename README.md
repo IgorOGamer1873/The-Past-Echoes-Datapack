@@ -4,7 +4,7 @@
 
 O The Past Echoes (TPE) é um servidor independente de Minecraft Java que estou desenvolvendo, aqui está o datapack para o Minecraft Java.
 
-## Versão do Minecraft: 26.3
+## Versão do Minecraft: 26.4
 
 ## Instalação
 
@@ -25,7 +25,9 @@ Alguns itens com poderes.
 Evoluções dos itens.  
 Ligamentos para melhorar os itens.  
 
-Futuramente bosses...
+Bosses.  
+Uma dimensão nova, O Abismo.  
+Itens artificiais e o Grimório das Relíquias.  
 
 
 

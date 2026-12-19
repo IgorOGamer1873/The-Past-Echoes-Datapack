@@ -1,0 +1,223 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Bússola dos Ecos",
+    "color": "dark_aqua",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 330,
+      "contents": {
+        "color": "gray",
+        "italic": true,
+        "text": "Qual relíquia a agulha deve procurar?"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "Machado de Batalha do Hastor",
+        "color": "gold"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 1"
+      }
+    },
+    {
+      "label": {
+        "text": "Espada do Vampiro",
+        "color": "dark_red"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 2"
+      }
+    },
+    {
+      "label": {
+        "text": "Totem do Lobisomem",
+        "color": "dark_gray"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 3"
+      }
+    },
+    {
+      "label": {
+        "text": "Membrana Espectral",
+        "color": "dark_gray"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 4"
+      }
+    },
+    {
+      "label": {
+        "text": "Espada do Guloso",
+        "color": "green"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 5"
+      }
+    },
+    {
+      "label": {
+        "text": "Pé de Bonnir",
+        "color": "green"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 6"
+      }
+    },
+    {
+      "label": {
+        "text": "Grito de Ferrun",
+        "color": "dark_gray"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 7"
+      }
+    },
+    {
+      "label": {
+        "text": "Bio-Catalisador",
+        "color": "dark_aqua"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 8"
+      }
+    },
+    {
+      "label": {
+        "text": "Fúria de Zeus",
+        "color": "gold"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 9"
+      }
+    },
+    {
+      "label": {
+        "text": "Chip-Mestre",
+        "color": "dark_aqua"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 10"
+      }
+    },
+    {
+      "label": {
+        "text": "Varinha do Inferno",
+        "color": "dark_red"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 11"
+      }
+    },
+    {
+      "label": {
+        "text": "Coração de Aeralin",
+        "color": "aqua"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 12"
+      }
+    },
+    {
+      "label": {
+        "text": "Coração do Berserker",
+        "color": "red"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 13"
+      }
+    },
+    {
+      "label": {
+        "text": "Coração de Zayros",
+        "color": "dark_purple"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 14"
+      }
+    },
+    {
+      "label": {
+        "text": "Espada Vazia",
+        "color": "dark_purple"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 15"
+      }
+    },
+    {
+      "label": {
+        "text": "Clava de Hastor",
+        "color": "gold"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 16"
+      }
+    },
+    {
+      "label": {
+        "text": "Lança da Skarp",
+        "color": "dark_purple"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 17"
+      }
+    },
+    {
+      "label": {
+        "text": "Cristal de Maeron",
+        "color": "light_purple"
+      },
+      "width": 160,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger Bussola set 18"
+      }
+    }
+  ],
+  "columns": 3,
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

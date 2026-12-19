@@ -1,0 +1,1 @@
+title @s actionbar [{text:"Prova · ",color:"light_purple"},{text:"Espada do Vampiro",color:"dark_red",bold:true},{text:"  ",color:"gray"},{score:{name:"@s",objective:"QP_vamp"},color:"white"},{text:" / 60 roubos de vida",color:"gray"}]

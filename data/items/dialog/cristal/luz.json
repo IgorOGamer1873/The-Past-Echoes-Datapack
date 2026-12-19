@@ -1,0 +1,87 @@
+{
+  "type": "minecraft:confirmation",
+  "title": {
+    "color": "gold",
+    "text": "Hastor, Deus da Luz",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Hastor: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "A luz não é arma, é escudo. Te dou vida, um escudo de luz e regeneração por 5 minutos."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "dark_purple",
+          "text": "Skarp: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Escudo. Que desperdício de cristal."
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "yellow",
+          "text": "Cura total · +10 corações · Absorção V · Resistência III · Regeneração III · Resistência ao fogo"
+        }
+      ],
+      "width": 320
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "color": "gray",
+          "text": "Recarga do cristal: 8 minutos",
+          "italic": true
+        }
+      ],
+      "width": 320
+    }
+  ],
+  "yes": {
+    "label": {
+      "color": "gold",
+      "text": "Aceitar a luz",
+      "bold": true
+    },
+    "width": 150,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 11"
+    }
+  },
+  "no": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 150,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

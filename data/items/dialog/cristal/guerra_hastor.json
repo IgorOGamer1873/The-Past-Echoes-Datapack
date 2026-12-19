@@ -1,0 +1,99 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "color": "gold",
+    "text": "A Clava de Hastor",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Hastor: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "A clava? Meu amigo morreu forjando ela pra mim. Foi a última coisa que ele fez."
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": [
+        {
+          "color": "gold",
+          "text": "Hastor: ",
+          "bold": true
+        },
+        {
+          "color": "white",
+          "text": "Ele virou o Bio-Catalisador tentando matar o Zayros. Por que eu deixaria você empunhar o que ele deu a vida pra criar?"
+        }
+      ]
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 320,
+      "contents": {
+        "color": "gray",
+        "italic": true,
+        "text": "Convença Hastor."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "color": "gold",
+        "text": "\"Porque eu sou mais forte que você.\""
+      },
+      "width": 310,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 371"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "\"Porque eu preciso vencer qualquer um que aparecer.\""
+      },
+      "width": 310,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 372"
+      }
+    },
+    {
+      "label": {
+        "color": "gold",
+        "text": "\"Pra que a morte dele não tenha sido em vão. A força que ele te deu tem que continuar lutando.\""
+      },
+      "width": 310,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CristalE set 373"
+      }
+    }
+  ],
+  "columns": 1,
+  "exit_action": {
+    "label": {
+      "color": "gray",
+      "text": "Voltar"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "trigger CristalE set 10"
+    }
+  },
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "close"
+}

@@ -1,5 +1,3 @@
-tellraw @s {text:"O que as Bindings desse item faz?"}
-tellraw @s {text:"Binding 1: -Cooldown"}
-tellraw @s {text:"Binding 2: Dash mais longo"}
-tellraw @s {text:"Binding 3: Velocidade extra após o dash"}
+dialog show @s items:binds/bonnir
 scoreboard players set @s Ligamento_Pe_De_Bonnir 0
+execute at @s run playsound ui.button.click player @s ~ ~ ~ 0.5 1.2

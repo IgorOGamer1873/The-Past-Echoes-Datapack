@@ -1,0 +1,1 @@
+$summon glow_item_frame $(x) $(y) $(z) {block_pos:[I;$(x),$(y),$(z)],Facing:$(f),Fixed:1b,Invulnerable:1b,Silent:1b,Tags:["TemploQuadro"],Item:{id:"$(item)",count:1,components:{"minecraft:custom_name":{"text":"$(nome)","color":"$(cor)","bold":true,"italic":false},"minecraft:enchantment_glint_override":true}}}
