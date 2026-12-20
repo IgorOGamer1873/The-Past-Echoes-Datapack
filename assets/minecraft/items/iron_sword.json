@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:component",
+    "predicate": "minecraft:custom_data",
+    "value": "{Vamp:1b,E:1b}",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "tpe:item/espada_vampiro_evoluida"
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "minecraft:component",
+      "predicate": "minecraft:custom_data",
+      "value": "{Vamp:1b}",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "tpe:item/espada_vampiro"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/iron_sword"
+      }
+    }
+  }
+}

@@ -1,2 +1,2 @@
-tag @s remove SemPvP
-attribute @s minecraft:attack_damage modifier remove items:sem_pvp
+tag @s remove ZonaPaz
+execute if entity @s[team=tpe_paz] run team leave @s

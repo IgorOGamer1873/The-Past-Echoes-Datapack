@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:component",
+    "predicate": "minecraft:custom_data",
+    "value": "{VI:1b,E:1b}",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "tpe:item/varinha_inferno_evoluida"
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "minecraft:component",
+      "predicate": "minecraft:custom_data",
+      "value": "{VI:1b}",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "tpe:item/varinha_inferno"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/blaze_rod"
+      }
+    }
+  }
+}

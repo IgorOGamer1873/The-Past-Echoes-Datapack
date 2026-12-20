@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:component",
+    "predicate": "minecraft:custom_data",
+    "value": "{Bio:1b,E:1b}",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "tpe:item/bio_catalisador_evoluida"
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "minecraft:component",
+      "predicate": "minecraft:custom_data",
+      "value": "{Bio:1b}",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "tpe:item/bio_catalisador"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/nether_star"
+      }
+    }
+  }
+}

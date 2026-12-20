@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "tpe:item/arco_chama_pulling_0"
+  }
+}

@@ -367,3 +367,6 @@ scoreboard objectives add Bussola trigger
 scoreboard players set #1200 AbTmp 1200
 # Resetar
 scoreboard objectives add R_lab dummy
+team add tpe_paz
+team modify tpe_paz friendlyFire false
+team modify tpe_paz seeFriendlyInvisibles false

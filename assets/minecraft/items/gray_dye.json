@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:component",
+    "predicate": "minecraft:custom_data",
+    "value": "{lobisomem:1b,E:1b}",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "tpe:item/totem_lobisomem_evoluida"
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "minecraft:component",
+      "predicate": "minecraft:custom_data",
+      "value": "{lobisomem:1b}",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "tpe:item/totem_lobisomem"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/gray_dye"
+      }
+    }
+  }
+}

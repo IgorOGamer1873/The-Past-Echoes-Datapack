@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "tpe:item/varinha_inferno_evoluida"
+  }
+}

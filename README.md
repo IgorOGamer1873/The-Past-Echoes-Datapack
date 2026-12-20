@@ -24,7 +24,7 @@ O **The Past Echoes (TPE)** é um servidor independente de Minecraft Java que es
 - **O Abismo**: uma dimensão nova, com puzzles, parkours, mobs e segredos.
 - **Itens artificiais**: cinco ferramentas e armas, uma para cada elemento.
 - **Grimório das Relíquias**: o livro que explica cada relíquia e a prova dela.
-- **Texturas próprias** para itens e personagens.
+- **Texturas próprias** para todas as relíquias (e as formas evoluídas), itens artificiais e personagens.
 
 ## Instalação
 
